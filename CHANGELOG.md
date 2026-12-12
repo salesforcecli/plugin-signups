@@ -1,3 +1,9 @@
+## [3.0.22](https://github.com/salesforcecli/plugin-signups/compare/3.0.21...3.0.22) (2026-12-12)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/kit from 4.0.10 to 4.0.12 ([69142f7](https://github.com/salesforcecli/plugin-signups/commit/69142f7fdc3fece7942dbb849671333febb9d6ab))
+
 ## [3.0.21](https://github.com/salesforcecli/plugin-signups/compare/3.0.20...3.0.21) (2026-12-05)
 
 ### Bug Fixes
