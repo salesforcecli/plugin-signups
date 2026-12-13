@@ -1,3 +1,9 @@
+## [3.0.24](https://github.com/salesforcecli/plugin-signups/compare/3.0.23...3.0.24) (2026-12-13)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/core from 9.6.0 to 9.6.6 ([9d65bbe](https://github.com/salesforcecli/plugin-signups/commit/9d65bbe74d302384c4d6c8cd68d26880f9993935))
+
 ## [3.0.23](https://github.com/salesforcecli/plugin-signups/compare/3.0.22...3.0.23) (2026-12-12)
 
 ### Bug Fixes
