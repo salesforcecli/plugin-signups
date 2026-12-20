@@ -1,3 +1,9 @@
+## [3.0.26](https://github.com/salesforcecli/plugin-signups/compare/3.0.25...3.0.26) (2026-12-20)
+
+### Bug Fixes
+
+- **deps:** bump @oclif/core from 5.1.17 to 5.1.18 ([046be0e](https://github.com/salesforcecli/plugin-signups/commit/046be0efd5ee71af26c94080bf64bd46733a16cc))
+
 ## [3.0.25](https://github.com/salesforcecli/plugin-signups/compare/3.0.24...3.0.25) (2026-12-13)
 
 ### Bug Fixes
