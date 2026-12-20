@@ -1,3 +1,9 @@
+## [3.0.27](https://github.com/salesforcecli/plugin-signups/compare/3.0.26...3.0.27) (2026-12-20)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/sf-plugins-core from 13.0.14 to 13.0.15 ([e05ee57](https://github.com/salesforcecli/plugin-signups/commit/e05ee57b415fb24d6188291525ab6d6e38ea8bac))
+
 ## [3.0.26](https://github.com/salesforcecli/plugin-signups/compare/3.0.25...3.0.26) (2026-12-20)
 
 ### Bug Fixes
